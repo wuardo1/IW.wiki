@@ -1,9 +1,9 @@
 # Miembros
--
--
--
--
--
+* Estíbaliz Maneiro Ortega
+* Féliz Minzenmay
+* Alberto Rozados Vallejo
+* Pedro Jesús Sánchez Sánchez
+* Pablo Triguero Heredia
 
 # Herramientas
 -
