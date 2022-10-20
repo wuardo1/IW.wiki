@@ -13,3 +13,13 @@
 (Mirar rubrica para ver que añadir)
 
 # Definición del DONE
+
+# Reparto de roles
+* Scrum Master:
+* Product Owner:
+* Arquitecto software:
+* Analista: Estíbaliz Maneiro Ortega
+* Diseñador de interfaz de usuario: Estíbaliz Maneiro Ortega
+* Programador: Alberto Rozados Vallejo
+* Tester:
+* Administrador de sistemas:
