@@ -1,18 +1,13 @@
-# Miembros
+# Miembros del equipo
 * Estíbaliz Maneiro Ortega
 * Féliz Minzenmay
 * Alberto Rozados Vallejo
 * Pedro Jesús Sánchez Sánchez
 * Pablo Triguero Heredia
 
-# Herramientas
-* **Discord:** Para la comunicación del equipo, reuniones, notas...
-* Eclipse IDE
-* Apache Maven
-* Vaadin
-(Mirar rubrica para ver que añadir)
-
-# Definición del DONE
+# Reuniones del equipo
+Las reuniones del equipo al completo se harán mínimo una cada dos semanas, por problemas de incompatibilidad horaria, para ver cómo avanzar con el projecto y acordar el desarrollo. 
+Se harán tantas reuniones como sean necesarias para aclarar dudas.
 
 # Reparto de roles
 * Scrum Master:
@@ -23,3 +18,12 @@
 * Programador: Alberto Rozados Vallejo
 * Tester:
 * Administrador de sistemas:
+
+# Herramientas
+* **Discord:** Para la comunicación del equipo, reuniones, notas...
+* Eclipse IDE
+* Apache Maven
+* Vaadin
+* _Y más herramientas que se irán incorporando a medida que se realice el proyecto_
+
+# Definición del DONE
