@@ -1,6 +1,6 @@
 # Miembros del equipo
 * Estíbaliz Maneiro Ortega
-* Féliz Minzenmay
+* Félix Minzenmay
 * Alberto Rozados Vallejo
 * Pedro Jesús Sánchez Sánchez
 * Pablo Triguero Heredia
@@ -12,8 +12,10 @@ Se harán tantas reuniones como sean necesarias para aclarar dudas.
 # Reparto de roles
 * **Scrum Master:**
 * **Product Owner:**
+  * Félix Minzenmay
 * **Arquitecto software:** 
   * Pedro Jesús Sánchez Sánchez 
+  * Félix Minzenmay
 * **Analista:** 
   * Estíbaliz Maneiro Ortega
 * **Diseñador de interfaz de usuario:** 
