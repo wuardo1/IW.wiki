@@ -10,14 +10,14 @@ Las reuniones del equipo al completo se harán mínimo una cada dos semanas, por
 Se harán tantas reuniones como sean necesarias para aclarar dudas.
 
 # Reparto de roles
-* Scrum Master:
-* Product Owner:
-* Arquitecto software:
-* Analista: Estíbaliz Maneiro Ortega
-* Diseñador de interfaz de usuario: Estíbaliz Maneiro Ortega
-* Programador: Alberto Rozados Vallejo
-* Tester:
-* Administrador de sistemas:
+* **Scrum Master:**
+* **Product Owner:**
+* **Arquitecto software:**
+* **Analista:** Estíbaliz Maneiro Ortega
+* **Diseñador de interfaz de usuario:** Estíbaliz Maneiro Ortega
+* **Programador:** Alberto Rozados Vallejo
+* **Tester:**
+* **Administrador de sistemas:**
 
 # Herramientas
 * **Discord:** Para la comunicación del equipo, reuniones, notas...
