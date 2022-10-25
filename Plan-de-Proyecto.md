@@ -11,6 +11,7 @@ Se harán tantas reuniones como sean necesarias para aclarar dudas.
 
 # Reparto de roles
 * **Scrum Master:**
+  * Alberto Rozados Vallejo
 * **Product Owner:**
   * Félix Minzenmay
 * **Arquitecto software:** 
@@ -24,6 +25,7 @@ Se harán tantas reuniones como sean necesarias para aclarar dudas.
 * **Programador:** Todos los miembros del equipo
 * **Tester:**
 * **Administrador de sistemas:**
+  * Alberto Rozados Vallejo
 
 # Herramientas
 * **Discord:** Para la comunicación del equipo, reuniones, notas...
