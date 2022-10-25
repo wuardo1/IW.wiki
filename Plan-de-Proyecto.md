@@ -12,9 +12,9 @@ Se harán tantas reuniones como sean necesarias para aclarar dudas.
 # Reparto de roles
 * **Scrum Master:**
 * **Product Owner:**
-* **Arquitecto software:**
+* **Arquitecto software:** Pedro Jesús Sánchez Sánchez 
 * **Analista:** Estíbaliz Maneiro Ortega
-* **Diseñador de interfaz de usuario:** Estíbaliz Maneiro Ortega
+* **Diseñador de interfaz de usuario:** Estíbaliz Maneiro Ortega, Pedro Jesús Sánchez Sánchez
 * **Programador:** Todos los miembros del equipo
 * **Tester:**
 * **Administrador de sistemas:**
