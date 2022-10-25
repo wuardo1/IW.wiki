@@ -15,7 +15,7 @@ Se harán tantas reuniones como sean necesarias para aclarar dudas.
 * **Arquitecto software:**
 * **Analista:** Estíbaliz Maneiro Ortega
 * **Diseñador de interfaz de usuario:** Estíbaliz Maneiro Ortega
-* **Programador:** Alberto Rozados Vallejo
+* **Programador:** Todos los miembros del equipo
 * **Tester:**
 * **Administrador de sistemas:**
 
