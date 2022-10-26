@@ -24,6 +24,7 @@ Se harán tantas reuniones como sean necesarias para aclarar dudas.
   * Pedro Jesús Sánchez Sánchez
 * **Programador:** Todos los miembros del equipo
 * **Tester:**
+  * Pablo Triguero Heredia
 * **Administrador de sistemas:**
   * Alberto Rozados Vallejo
 
