@@ -19,6 +19,7 @@ Se harán tantas reuniones como sean necesarias para aclarar dudas.
   * Félix Minzenmay
 * **Analista:** 
   * Estíbaliz Maneiro Ortega
+  * Pablo Triguero Heredia
 * **Diseñador de interfaz de usuario:** 
   * Estíbaliz Maneiro Ortega
   * Pedro Jesús Sánchez Sánchez
