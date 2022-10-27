@@ -35,7 +35,6 @@ Se harán tantas reuniones como sean necesarias para aclarar dudas.
 * Eclipse IDE
 * Apache Maven
 * Vaadin
-* Lucidchart
 * _Y más herramientas que se irán incorporando a medida que progrese la asignatura y el proyecto_
 
 # Definición del DONE
