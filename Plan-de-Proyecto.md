@@ -23,7 +23,8 @@ Se harán tantas reuniones como sean necesarias para aclarar dudas.
 * **Diseñador de interfaz de usuario:** 
   * Estíbaliz Maneiro Ortega
   * Pedro Jesús Sánchez Sánchez
-* **Programador:** Todos los miembros del equipo
+* **Programador:** 
+  * Todos los miembros del equipo
 * **Tester:**
   * Pablo Triguero Heredia
 * **Administrador de sistemas:**
