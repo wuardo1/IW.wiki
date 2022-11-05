@@ -39,3 +39,4 @@ Se harán tantas reuniones como sean necesarias para aclarar dudas.
 * _Y más herramientas que se irán incorporando a medida que progrese la asignatura y el proyecto_
 
 # Definición del DONE
+Tomaremos como "done" aquello que hayamos terminado y además probado que funciona como se espera tanto por el creador del elemento o función en cuestión, tanto como por otro integrante del equipo.
