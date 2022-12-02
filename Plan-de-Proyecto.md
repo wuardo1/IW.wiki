@@ -35,7 +35,8 @@ Se harán tantas reuniones como sean necesarias para aclarar dudas.
 * Eclipse IDE
 * Apache Maven
 * Vaadin
-* diagrams.net: Para el diseño de modelo de casos de uso
+* Lucidchart
+* Canva: Para el diseño de los bocetos
 * _Y más herramientas que se irán incorporando a medida que progrese la asignatura y el proyecto_
 
 # Definición del DONE
