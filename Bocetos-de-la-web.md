@@ -1,4 +1,4 @@
-# Boceto de la pantalla principal o home
+## Boceto de la pantalla principal o home
 ![Home](https://github.com/wuardo1/IW/blob/main/Wiki/Bocetos_web_img/IW%20-%202223%20-%20Boceto%20Home.png)
 En la pantalla principal habrá una barra de navegación superior donde tendremos tres botones:
 * **INICIO:** Donde se cargará esta vista.
