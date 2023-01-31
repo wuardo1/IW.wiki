@@ -1,1 +1,1 @@
-Documentación oficial del proyecto banca online.
+Official documentation of the online banking project.
