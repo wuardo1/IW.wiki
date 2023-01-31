@@ -91,3 +91,5 @@ Focus on testing the most complex parts of the application to ensure stability a
 * Vaadin
 * Lucidchart
 * PostgreSQL
+* Github (actions)
+* Amazon Beanstalk
