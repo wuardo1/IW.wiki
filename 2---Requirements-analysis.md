@@ -1,7 +1,9 @@
 # Introduction
 The goal of this requirements analysis is to define the functional and non-functional requirements for a web-based banking application that allows users to perform basic transactions and credit card functionality. This analysis will help to ensure that the final product meets the needs of the users and stakeholders.
 
-# Functional Requirements
+# Requirements
+
+## Functional Requirements
 
 - User Authentication: Users should be able to log into the application using a secure authentication system.
 - Registration: Users should be able to register and create an account.
@@ -11,7 +13,7 @@ The goal of this requirements analysis is to define the functional and non-funct
 - REST API: A REST API should be available for integration with other systems and allow transactions between bank accounts and credit card payments.
 - User-Friendly Interface: The application should have a user-friendly interface, built with Vaadin.
 
-# Non-Functional Requirements
+## Non-Functional Requirements
 
 - Security: The application should be secure and protect sensitive information such as passwords and financial data.
 - Performance: The application should be able to handle high traffic and perform efficiently.
