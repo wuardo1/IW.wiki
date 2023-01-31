@@ -7,6 +7,10 @@ The architecture of the application will be based on the Model-View-Presenter (M
 ## Data Model
 The data model will be designed to store information about users, transactions, and credit cards. The model will be implemented using a PostgreSQL database management system and will use the Java Persistence API (JPA) to interact with the database.
 
+### Entity Relationship Model
+
+![ER](https://user-images.githubusercontent.com/64661015/215890721-c415bf5f-de07-4e07-8fbb-7435a7f462fa.svg)
+
 ## Backend
 The backend of the application will be built using Spring Boot, a popular Java-based framework for building microservices. The backend will handle all the business logic and data access and provide a REST API for integration with other systems.
 
@@ -21,6 +25,4 @@ The Simple Banking App with Spring Boot and Vaadin will be deployed on Amazon We
 
 
 
-# Entity Relationship Model
 
-![ER](https://user-images.githubusercontent.com/64661015/215890721-c415bf5f-de07-4e07-8fbb-7435a7f462fa.svg)
