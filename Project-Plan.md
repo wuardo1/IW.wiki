@@ -1,5 +1,5 @@
 # Introduction
-This project was originally a team effort to develop a web application using Spring Boot and Vaadin. However, due to unforeseen circumstances, 4 out of 5 team members had to leave the project, leaving just one person to complete the task. The original project plan was discarded, and the timeline was shortened to just 2 weeks.
+This project was originally a team effort to develop a web application using Spring Boot and Vaadin. However, due to unforeseen circumstances, 4 out of 5 team members had to leave the project, leaving just one person to complete the task. The original project plan was discarded, and the timeline was shortened to just 3 weeks.
 
 # Plan
 
@@ -7,14 +7,14 @@ This project was originally a team effort to develop a web application using Spr
 
 To build a web-based banking application that allows users to perform basic transactions and credit card functionality.
 
-Timeline: 2 weeks
+Timeline: 3 weeks
 
 ## Steps
 
 1. Login
 
-Implement a secure login system for users to access the application.
-Utilize Vaadin for a user-friendly interface.
+> Implement a secure login system for users to access the application.
+> Utilize Vaadin for a user-friendly interface.
 
 2. Database Connection
 
