@@ -9,7 +9,7 @@ The data model will be designed to store information about users, transactions, 
 
 ### Entity Relationship Model
 
-![ER](https://user-images.githubusercontent.com/64661015/215890721-c415bf5f-de07-4e07-8fbb-7435a7f462fa.svg =500x)
+![ER](https://user-images.githubusercontent.com/64661015/215890721-c415bf5f-de07-4e07-8fbb-7435a7f462fa.svg)
 
 ## Backend
 The backend of the application will be built using Spring Boot, a popular Java-based framework for building microservices. The backend will handle all the business logic and data access and provide a REST API for integration with other systems.
