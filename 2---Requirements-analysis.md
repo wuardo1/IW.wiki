@@ -30,6 +30,3 @@ The goal of this requirements analysis is to define the functional and non-funct
 ![Diagrama de casos de uso versión 0 2 - Op  bancarias](https://user-images.githubusercontent.com/64661015/215905275-31637c1b-f0c0-41eb-b3aa-b11f12de8d99.svg)
 ![Diagrama de casos de uso versión 0 2 - Op  de admin](https://user-images.githubusercontent.com/64661015/215905279-df3f2414-e8cd-4ad1-ac8e-ef0730dfdebb.svg)
 ![Diagrama de casos de uso versión 0 2 - Op  de comunicación](https://user-images.githubusercontent.com/64661015/215905280-b29064cc-94f9-47e9-8df3-39879962298f.svg)
-
-# Conclusion
-This requirements analysis provides a clear and comprehensive overview of the functional and non-functional requirements for the Simple Banking App with Spring Boot and Vaadin. By defining these requirements, the development team can ensure that the final product meets the needs of the users and stakeholders.
